@@ -1,12 +1,16 @@
 body {
   background: gray;
   font-family: sans-serif;
+  font-size: 12px;
 }
-
+* {
+  box-sizing: border-box;
+}
 .card {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 8px;
 }
 
 .title,
@@ -17,4 +21,25 @@ body {
 
 button {
   background: white;
+}
+
+.content {
+  padding: 16px 8px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+.button-container {
+  padding: 8px;
+  text-align: center;
+}
+
+#big-button {
+  display: block;
+  padding: 8px 24px;
+  margin: 0 auto;
 }
